@@ -1,0 +1,9 @@
+{
+  "name": "compaction-placement-check",
+  "form": "script",
+  "post_slug": "context-compaction-guardrails",
+  "post_url": "https://jyoung.dev/blog/context-compaction-guardrails/",
+  "post_title": "What Survives Compaction Is Not What Your Agent Obeys",
+  "description": "Read-only scan that finds every must-never rule in a repo's CLAUDE.md, AGENTS.md, .claude/rules/ and nested instruction files, reports whether Claude Code re-injects that surface after compaction (flagging paths: scoping and nested files), and whether a permissions.deny entry or deterministic PreToolUse hook enforces it; exits 1 when a must-never rule exists only as text",
+  "standalone": true
+}
