@@ -1,0 +1,9 @@
+{
+  "name": "sdlc-leak-audit",
+  "form": "script",
+  "post_slug": "agentic-sdlc",
+  "post_url": "https://jyoung.dev/blog/agentic-sdlc/",
+  "post_title": "The Agentic SDLC: Where the Bottleneck Moves When Agents Code",
+  "description": "Pulls a GitHub repo's monthly delivery chain (commits, PRs opened and merged, unreviewed merges, time to first review, PR size, releases, reverts) with gh and names the rung whose ratio dropped most month over month",
+  "standalone": true
+}
