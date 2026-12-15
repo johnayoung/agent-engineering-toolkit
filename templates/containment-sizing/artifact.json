@@ -1,0 +1,9 @@
+{
+  "name": "containment-sizing",
+  "form": "script",
+  "post_slug": "agent-containment-oversight-capacity",
+  "post_url": "https://jyoung.dev/blog/agent-containment-oversight-capacity/",
+  "post_title": "Size Agent Containment to Who Is Watching, Not Just the Task",
+  "description": "Reads a repo's Claude Code settings (managed, user, project, local) and checks them against a declared watcher mode (attended-expert, attended-distracted, unattended, fleet), printing each gap in sandbox, egress, permission mode, allow-rule breadth, and credential reach with the settings rule that closes it; ships with the post's five-question route as a checklist",
+  "standalone": true
+}
