@@ -1,0 +1,9 @@
+{
+  "name": "proof-receipt",
+  "form": "script",
+  "post_slug": "proofs-verifier-agent-written-code",
+  "post_url": "https://jyoung.dev/blog/proofs-verifier-agent-written-code/",
+  "post_title": "Proofs for Agent-Written Code: What “Verified” Actually Buys You",
+  "description": "Detects Lean, Dafny, Verus and Kani in a repo, runs each tool's own audit, diffs theorem and ensures statements against the base branch to catch weakening, and prints a three-line receipt (acceptance, binding, fidelity) plus the clauses a human still has to review",
+  "standalone": true
+}
